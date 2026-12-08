@@ -1,0 +1,49 @@
+# CMake 构建目录和生成文件
+build/
+bin/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+install_manifest.txt
+compile_commands.json
+/Makefile
+/test/testmuduo/Makefile
+
+# 编译产物和预编译头
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+*.out
+*.gch
+*.pch
+*.dSYM/
+
+# 本机编辑器配置和临时文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 运行日志和进程文件
+*.log
+*.pid
+/core
+/core.[0-9]*
+
+# 本地连接配置和手工测试记录
+.env
+.env.*
+!.env.example
+/src/server/db/db_config.local.hpp
+/test/input.txt

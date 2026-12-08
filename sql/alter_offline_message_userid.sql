@@ -1,0 +1,3 @@
+ALTER TABLE `OfflineMessage`
+    DROP PRIMARY KEY,
+    MODIFY COLUMN `userid` INT NOT NULL;
